@@ -411,55 +411,55 @@
     col: 0
     width: 24
     height: 6
-  - title: Orders with 70%+ chances of a bad review
-    name: Orders with 70%+ chances of a bad review
-    model: thelookfvi
-    explore: order_items
-    type: looker_column
-    fields: [order_items.created_date, order_items.count]
-    fill_fields: [order_items.created_date]
-    filters:
-      order_items.created_date: 15 days
-      reviews_probs.no_probability: ">0.7"
-    sorts: [order_items.created_date desc]
-    limit: 500
-    column_limit: 50
-    x_axis_gridlines: false
-    y_axis_gridlines: true
-    show_view_names: false
-    show_y_axis_labels: true
-    show_y_axis_ticks: true
-    y_axis_tick_density: default
-    y_axis_tick_density_custom: 5
-    show_x_axis_label: true
-    show_x_axis_ticks: true
-    y_axis_scale_mode: linear
-    x_axis_reversed: false
-    y_axis_reversed: false
-    plot_size_by_field: false
-    trellis: ''
-    stacking: ''
-    limit_displayed_rows: false
-    legend_position: center
-    point_style: none
-    show_value_labels: false
-    label_density: 25
-    x_axis_scale: auto
-    y_axis_combined: true
-    ordering: none
-    show_null_labels: false
-    show_totals_labels: false
-    show_silhouette: false
-    totals_color: "#808080"
-    hidden_pivots: {}
-    show_null_points: true
-    interpolation: linear
-    defaults_version: 1
-    listen: {}
-    row: 6
-    col: 0
-    width: 24
-    height: 6
+#   - title: Orders with 70%+ chances of a bad review
+#     name: Orders with 70%+ chances of a bad review
+#     model: thelookfvi
+#     explore: order_items
+#     type: looker_column
+#     fields: [order_items.created_date, order_items.count]
+#     fill_fields: [order_items.created_date]
+#     filters:
+#       order_items.created_date: 15 days
+#       reviews_probs.no_probability: ">0.7"
+#     sorts: [order_items.created_date desc]
+#     limit: 500
+#     column_limit: 50
+#     x_axis_gridlines: false
+#     y_axis_gridlines: true
+#     show_view_names: false
+#     show_y_axis_labels: true
+#     show_y_axis_ticks: true
+#     y_axis_tick_density: default
+#     y_axis_tick_density_custom: 5
+#     show_x_axis_label: true
+#     show_x_axis_ticks: true
+#     y_axis_scale_mode: linear
+#     x_axis_reversed: false
+#     y_axis_reversed: false
+#     plot_size_by_field: false
+#     trellis: ''
+#     stacking: ''
+#     limit_displayed_rows: false
+#     legend_position: center
+#     point_style: none
+#     show_value_labels: false
+#     label_density: 25
+#     x_axis_scale: auto
+#     y_axis_combined: true
+#     ordering: none
+#     show_null_labels: false
+#     show_totals_labels: false
+#     show_silhouette: false
+#     totals_color: "#808080"
+#     hidden_pivots: {}
+#     show_null_points: true
+#     interpolation: linear
+#     defaults_version: 1
+#     listen: {}
+#     row: 6
+#     col: 0
+#     width: 24
+#     height: 6
   - title: Responses per Rate
     name: Responses per Rate
     model: thelookfvi

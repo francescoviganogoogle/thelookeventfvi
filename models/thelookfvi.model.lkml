@@ -80,6 +80,7 @@ explore: order_items {
   join: discounts {
     view_label: "Discounts"
     type: inner
+    relationship: one_to_many
     sql_on: ${products.id} = ${discounts.product_id} ;;
   }
 

@@ -939,12 +939,11 @@
     y_axes: []
     defaults_version: 1
     listen:
-      Brand: product_viewed.brand
       State: users.state
       City: users.city
       Traffic Source: users.traffic_source
-      Gender: users.gender
-      Event Date: events.event_date
+      User Gender: users.gender
+      Date: events.event_date
       Country: users.country
     row: 26
     col: 10
